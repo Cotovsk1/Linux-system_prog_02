@@ -1,9 +1,5 @@
-# Build directories
-build/
-*.exe
-*.o
-*.a
-*.dll
+# Build artifacts (but keep build directory)
+
 
 # CMake
 CMakeCache.txt
