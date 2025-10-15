@@ -1,0 +1,3 @@
+C:/Users/admin/cursova/lab_02/build/CMakeFiles/calculator.dir
+C:/Users/admin/cursova/lab_02/build/CMakeFiles/edit_cache.dir
+C:/Users/admin/cursova/lab_02/build/CMakeFiles/rebuild_cache.dir
